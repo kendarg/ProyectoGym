@@ -10,11 +10,12 @@
                                         COACH
                  ================================================ -->
             <div class="col-12 col-lg-6">
-                <div class="card h-100">
+                <div class="card h-100 booking-card-coach">
                     <img src="imgReservas/Coach.webp" alt="Entrenamiento personalizado con coach"
                         class="booking-card-img booking-img-coach" loading="lazy">
                     <div class="card-body">
-                        <h2 class="card-title">Coach</h2>
+                        <span class="card-eyebrow">Entrenamiento</span>
+                        <h2 class="card-title">Sesión con <span class="accent">Coach</span></h2>
                         <p class="card-text">Reserva una sesión de entrenamiento personalizado.</p>
                         <button type="button" class="btn btn-success"
                             (click)="tipoAtencion = 'coach'; limpiarFormulario(); modalAbierto = true">
@@ -27,11 +28,12 @@
                                         FISIO
                  ================================================ -->
             <div class="col-12 col-lg-6">
-                <div class="card h-100">
-                    <img src="imgReservas/Fisio.webp" alt="Entrenamiento personalizado con coach"
+                <div class="card h-100 booking-card-fisio">
+                    <img src="imgReservas/Fisio.webp" alt="Sesion con fisioterapeuta"
                         class="booking-card-img booking-img-fisio" loading="lazy">
                     <div class="card-body">
-                        <h2 class="card-title">Fisio</h2>
+                        <span class="card-eyebrow">Fisioterapia</span>
+                        <h2 class="card-title">Sesión de <span class="accent">Fisio</span></h2>
                         <p class="card-text">Agenda una sesión de fisioterapia.</p>
                         <button type="button" class="btn btn-success"
                             (click)="tipoAtencion = 'fisio'; limpiarFormulario(); modalAbierto = true">
@@ -44,11 +46,13 @@
                                         SAUNA
                  ================================================ -->
             <div class="col-12 col-lg-6">
-                <div class="card h-100">
-                    <img src="imgReservas/Sauna.webp" alt="Entrenamiento personalizado con coach"
+                <div class="card h-100 booking-card-sauna">
+                    <img src="imgReservas/Sauna.webp" alt="Turno de sauna"
                         class="booking-card-img booking-img-sauna" loading="lazy">
+                    <p class="card-tagline">Relaja tu cuerpo, renueva tu energía</p>
                     <div class="card-body">
-                        <h2 class="card-title">Sauna</h2>
+                        <span class="card-eyebrow">Bienestar</span>
+                        <h2 class="card-title">Turno de <span class="accent">Sauna</span></h2>
                         <p class="card-text">Selecciona un turno para disfrutar del sauna.</p>
                         <button type="button" class="btn btn-success"
                             (click)="tipoAtencion = 'sauna'; limpiarFormulario(); modalAbierto = true">
@@ -61,11 +65,12 @@
                                     FIT-DIET
                  ================================================ -->
             <div class="col-12 col-lg-6">
-                <div class="card h-100">
-                    <img src="imgReservas/Fit-Diet.webp" alt="Entrenamiento personalizado con coach"
+                <div class="card h-100 booking-card-fit-diet">
+                    <img src="imgReservas/Fit-Diet.webp" alt="Asesoria nutricional"
                         class="booking-card-img booking-img-fit-diet" loading="lazy">
                     <div class="card-body">
-                        <h2 class="card-title">Fit-Diet</h2>
+                        <span class="card-eyebrow">Nutrición</span>
+                        <h2 class="card-title">Asesoría <span class="accent">Fit-Diet</span></h2>
                         <p class="card-text">Agenda una asesoría de nutrición.</p>
                         <button type="button" class="btn btn-success"
                             (click)="tipoAtencion = 'fit-diet'; limpiarFormulario(); modalAbierto = true">
@@ -78,11 +83,12 @@
                                         ZUMBA
                  ================================================ -->
             <div class="col-12 col-lg-6">
-                <div class="card h-100">
-                    <img src="imgReservas/Zumba.webp" alt="Entrenamiento personalizado con coach"
+                <div class="card h-100 booking-card-zumba">
+                    <img src="imgReservas/Zumba.webp" alt="Clase de Zumba"
                         class="booking-card-img booking-img-zumba" loading="lazy">
                     <div class="card-body">
-                        <h2 class="card-title">Zumba</h2>
+                        <span class="card-eyebrow">Baile</span>
+                        <h2 class="card-title">Clase de <span class="accent">Zumba</span></h2>
                         <p class="card-text">Encuentra una clase grupal de Zumba.</p>
                         <button type="button" class="btn btn-success"
                             (click)="tipoAtencion = 'zumba'; limpiarFormulario(); modalAbierto = true">
@@ -95,11 +101,16 @@
                                     BOX
                  ================================================ -->
             <div class="col-12 col-lg-6">
-                <div class="card h-100">
-                    <img src="imgReservas/Box.webp" alt="Entrenamiento personalizado con coach"
+                <div class="card h-100 booking-card-box">
+                    <img src="imgReservas/Box.webp" alt="Clase de Box"
                         class="booking-card-img booking-img-box" loading="lazy">
+                    <div class="card-badge">
+                        <strong>3</strong>
+                        <span>días por semana</span>
+                    </div>
                     <div class="card-body">
-                        <h2 class="card-title">Box</h2>
+                        <span class="card-eyebrow">Boxeo</span>
+                        <h2 class="card-title">Clase de <span class="accent">Box</span></h2>
                         <p class="card-text">Consulta y reserva una clase de boxeo.</p>
                         <button type="button" class="btn btn-success"
                             (click)="tipoAtencion = 'box'; limpiarFormulario(); modalAbierto = true">
