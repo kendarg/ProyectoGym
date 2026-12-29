@@ -69,8 +69,8 @@ export class Booking {
             });
             this.guardarReservas();
             this.mensajeConfirmacion =
-                `Reserva preparada correctamente para Coach. ` +
-                `Fecha: ${this.fechaReserva}. Hora: ${this.horaReserva}. ` +
+                `Cita con el Coach Agendada.\n` +
+                `Fecha: ${this.fechaReserva}.\n` + `Hora: ${this.horaReserva}.\n` +
                 `Entrenador: ${entrenador.nombre}`;
             this.mostrarAlerta(this.mensajeConfirmacion, 'success');
             return true;
@@ -81,7 +81,7 @@ export class Booking {
 
             if (!fisioterapeuta) {
                 this.mensajeConfirmacion =
-                    'No hay fisioterapeutas disponibles para esa fecha y hora. Selecciona otro horario.';
+                    'No hay fisioterapeutas disponibles para esa fecha y hora.\n Selecciona otro horario.';
                 this.mostrarAlerta(this.mensajeConfirmacion, 'error');
                 return false;
             }
@@ -96,8 +96,8 @@ export class Booking {
             });
             this.guardarReservas();
             this.mensajeConfirmacion =
-                `Reserva preparada correctamente para Fisio. ` +
-                `Fecha: ${this.fechaReserva}. Hora: ${this.horaReserva}. ` +
+                `Cita con el Fisioterapeuta Agendada.\n` +
+                `Fecha: ${this.fechaReserva}.\n` + `Hora: ${this.horaReserva}.\n` +
                 `Fisioterapeuta asignado: ${fisioterapeuta.nombre}`;
             this.mostrarAlerta(this.mensajeConfirmacion, 'success');
             return true;
@@ -129,8 +129,8 @@ export class Booking {
             });
             this.guardarReservas();
             this.mensajeConfirmacion =
-                `Reserva preparada correctamente para Fit-Diet. ` +
-                `Fecha: ${this.fechaReserva}. Hora: ${this.horaReserva}. ` +
+                `Cita con el nutricionista Agendada.\n` +
+                `Fecha: ${this.fechaReserva}.\n` + `Hora: ${this.horaReserva}.\n` +
                 `Nutricionista: ${nutricionista.nombre}`;
             this.mostrarAlerta(this.mensajeConfirmacion, 'success');
             return true;
@@ -159,9 +159,8 @@ export class Booking {
             });
             this.guardarReservas();
             this.mensajeConfirmacion =
-                `Reserva preparada correctamente para Sauna. ` +
-                `Fecha: ${this.fechaReserva}. Hora: ${this.horaReserva}. ` +
-                `Cupos restantes: ${this.cuposDisponiblesSauna(this.horaReserva)}`;
+                `Agendado cupo para el Sauna.\n` +
+                `Fecha: ${this.fechaReserva}.\n` + `Hora: ${this.horaReserva}.\n`;
             this.mostrarAlerta(this.mensajeConfirmacion, 'success');
             return true;
         }
@@ -190,9 +189,8 @@ export class Booking {
             });
             this.guardarReservas();
             this.mensajeConfirmacion =
-                `Reserva preparada correctamente para Zumba. ` +
-                `Fecha: ${this.fechaReserva}. Hora: ${this.horaReserva}. ` +
-                `Cupos restantes: ${this.cuposDisponiblesZumba(this.horaReserva)}`;
+                `Agendado cupo para Zumba.\n` +
+                `Fecha: ${this.fechaReserva}\n` + `Hora: ${this.horaReserva}.`;
             this.mostrarAlerta(this.mensajeConfirmacion, 'success');
             return true;
         }
@@ -253,10 +251,9 @@ export class Booking {
                 });
                 this.guardarReservas();
                 this.mensajeConfirmacion =
-                    `Reserva grupal de Box preparada correctamente. ` +
-                    `Fecha: ${this.fechaReserva}. Hora: ${this.horaReserva}. ` +
-                    `Entrenador: ${entrenador.nombre}. ` +
-                    `Cupos restantes: ${this.cuposDisponiblesBox(this.horaReserva)}`;
+                    `Agendada clase grupal de Box.\n` +
+                    `Fecha: ${this.fechaReserva}\n` + `Hora: ${this.horaReserva}.\n` +
+                    `Entrenador: ${entrenador.nombre}.`;
                 this.mostrarAlerta(this.mensajeConfirmacion, 'success');
                 return true;
             }
@@ -289,8 +286,8 @@ export class Booking {
             });
             this.guardarReservas();
             this.mensajeConfirmacion =
-                `Reserva individual de Box preparada correctamente. ` +
-                `Fecha: ${this.fechaReserva}. Hora: ${this.horaReserva}. ` +
+                `Agendada clase de Box.\n` +
+                `Fecha: ${this.fechaReserva}\n` + `Hora: ${this.horaReserva}.\n` +
                 `Entrenador: ${entrenador.nombre}`;
             this.mostrarAlerta(this.mensajeConfirmacion, 'success');
             return true;
@@ -826,7 +823,7 @@ export class Booking {
     ): void {
         void Swal.fire({
             title: tipo === 'success' ? '¡Reserva creada exitosamente!' : 'No se pudo crear la reserva',
-            text: mensaje,
+            html: mensaje.replace(/\n/g, '<br>'),
             icon: tipo,
             confirmButtonText: 'Aceptar',
             confirmButtonColor: tipo === 'success' ? '#3085d6' : '#d33'
